@@ -16,3 +16,9 @@ package.json:
 }
 
 ```
+
+install packages:
+```
+yarn install
+```
+
