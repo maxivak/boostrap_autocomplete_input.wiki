@@ -5,6 +5,10 @@ Welcome to the boostrap_autocomplete_input wiki!
 
 * [Using with Turbolinks](turbolinks)
 
+# Assets
+
+* [Assets](assets)
+
 # Examples
 * [Set value for text field explicitly](set-value-text)
 * [Set value for hidden field explicitly](set-value-hidden-id)
